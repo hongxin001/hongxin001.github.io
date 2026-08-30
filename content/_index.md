@@ -7,7 +7,7 @@ I am an Assistant Professor (Principal investigator, PhD supervisor) in [the Dep
 My research studies **reliable LLMs from both statistical and empirical perspectives**, aiming for large language models and LLM-driven agents that are aware of what they do not know and accountable for what they produce. Statistically, we develop algorithms that make reliability provable rather than assumed, building on conformal prediction, distribution-free risk control, and the theory of data selection. Empirically, we turn these principles into working systems along the model lifecycle, from the data and post-training stage, through inference and agentic deployment, to auditing what a deployed model actually is.
 
 <div class="research-flow">
-  <div class="flow-caption">Open questions across the LLM lifecycle</div>
+  <div class="flow-caption">Open reliability questions across the LLM lifecycle</div>
   <div class="flow-track">
     <div class="flow-node">
       <span class="research-icon"><i class="fas fa-tags"></i></span>

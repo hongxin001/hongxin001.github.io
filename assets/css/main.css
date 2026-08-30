@@ -940,6 +940,34 @@ li {
   margin-top: 0.5rem;
 }
 
+.student-since {
+  font-size: 0.72rem;
+  color: #bbb;
+  margin-top: 0.35rem;
+}
+
+/* Alumni: where they went next */
+.student-dest {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+/* Alumni: degree background, when the next step is not listed */
+.student-bg {
+  font-size: 0.8rem;
+  color: #999;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.student-dest i,
+.student-bg i {
+  margin-right: 0.35rem;
+  font-size: 0.72rem;
+}
+
 /* === Footer === */
 .site-footer {
   background: var(--bg-light);

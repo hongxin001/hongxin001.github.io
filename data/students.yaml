@@ -1,43 +1,31 @@
 lab_name: "Lab Members"
-lab_description: >
-  Our research group at SUSTech focuses on reliable machine learning, uncertainty estimation, 
-  data optimization, and privacy. We aim to develop deep learning models that can produce 
-  precise estimation of their uncertainty and improve data quality and efficiency in machine 
-  learning workflows.
-
-postdoc:
-  - name: "Hao Zeng"
-    background: "Ph.D., Xiamen University (co-supervised with Prof. B. Jing)"
-    start: "2024"
-    photo: ""
 
 phd:
+  - name: "Xiaohan Liu"
+    background: "B.S., SUSTech"
+    start: "2026"
+
   - name: "Shuoyuan Wang"
     background: "M.S., University of Macau"
-    start: "2023"
+    start: "2024"
 
   - name: "Hengxiang Zhang"
     background: "M.S., UESTC"
-    start: "2023"
+    start: "2024"
 
   - name: "Hanjie Yang"
     background: "M.S., DUT"
-    start: "2024"
+    start: "2025"
 
   - name: "Xiaoqi Qiu"
     background: "M.S., SZU"
-    start: "2024"
+    start: "2025"
 
   - name: "Zhenlong Liu"
     background: "B.S., SUSTech"
     start: "2023"
 
 master:
-  - name: "Beier Luo"
-    background: "B.S., SUSTech"
-    start: "2024"
-    photo: "img/students/beier.jpg"
-
   - name: "Cong Ding"
     background: "Now Intern at Tencent"
     start: "2023"
@@ -50,61 +38,97 @@ master:
     background: "B.S., WUST"
     start: "2024"
 
-research_assistants:
-  - name: "Huajun Xi"
-    background: "B.S., SUSTech"
+  - name: "Junxian Liu"
+    background: "M.S., CQU"
+    start: "2026"
 
-research_interns:
+research_assistants:
+  - name: "Hanyang Li"
+    background: "M.S., NUS"
+  
+  - name: "Yuqi Wu"
+    background: "M.S., DUT"
+  
+  - name: "Zihao Shi"
+    background: "M.S., FDU"
+
+  - name: "Zijie Lan"
+    background: "M.S., FU"
+    
+undergraduate:
+  - name: "Huipeng Huang"
+    background: "B.S., SUSTech"
+    start: "2023"
+
+  - name: "Ruidong Qiu"
+    background: "B.S., SUSTech"
+    start: "2025"
+
+past_members:
+  # Each entry: "role" = position and years in the group.
+  # Then EITHER "now" (next step, rendered as "→ destination")
+  # OR "background" (degree/affiliation, rendered with a graduation-cap marker).
+  # Both may be given; the destination is shown first.
+  - name: "Jianguo Huang"
+    role: "Research Intern, 2023-2024"
+    now: "Ph.D. student, NTU Singapore"
+
+  - name: "Wenyu Jiang"
+    role: "Research Intern, 2023-2024"
+    now: "Qingyun, Tencent"
+
+  - name: "Qiqi Tao"
+    role: "Research Intern, 2024"
+    now: "Ph.D. student, SUTD Singapore"
+
+  - name: "Hongfu Gao"
+    role: "Research Intern, 2024"
+    now: "Ph.D. student, NUS"
+
+  - name: "Jianqing Song"
+    role: "Research Intern, 2024"
+    background: "Ph.D. student, Nanjing University"
+
+  - name: "Kangdao Liu"
+    role: "Research Intern, 2024"
+    background: "Ph.D. student, University of Macau"
+
+  - name: "Xuanning Zhou"
+    role: "Research Intern, 2024-2025"
+    now: "M.Phil. student, CUHK(SZ)"
+
   - name: "Haotian Zhang"
+    role: "Research Intern, 2025-2026"
     background: "M.S. student, DUT"
 
+  - name: "Qiang Hu"
+    role: "Undergraduate Researcher, 2025"
+    now: "Ph.D. student, SUNY Buffalo"
+
   - name: "Wenbo Liao"
+    role: "Research Intern, 2025-2026"
     background: "Ph.D. student, CUHK"
 
   - name: "Qingyang Hao"
+    role: "Research Assistant, 2025-2026"
     background: "M.S., THU(SZ)"
 
   - name: "Yuhan Li"
+    role: "Research Intern, 2025"
     background: "Undergraduate student, SDU(Weihai)"
 
-  - name: "Zihao Shi"
-    background: "M.S. student, FDU"
+  - name: "Beier Luo"
+    role: "Master Student, 2024-2026"
+    now: "Ph.D. student, NTU"
 
-past_members:
-  - name: "Jianguo Huang"
-    background: "Research Intern (2023-2024)"
-    now: "Ph.D. student at NTU, Singapore"
+  - name: "Hao Zeng"
+    role: "Postdoc, 2024-2026"
+    now: "Lecturer, UESTC"
 
-  - name: "Qiqi Tao"
-    background: "Research Intern (2024)"
-    now: "Ph.D. student at SUTD, Singapore"
+  - name: "Huajun Xi"
+    role: "Undergraduate Researcher, 2025"
+    now: "Ph.D. student, MBZUAI"
 
-  - name: "Hongfu Gao"
-    background: "Research Intern (2024)"
-    now: "Ph.D. student at NUS"
-
-  - name: "Jianqing Song"
-    background: "Research Intern (2024)"
-    now: "Ph.D. student at Nanjing University"
-
-  - name: "Wenyu Jiang"
-    background: "Research Intern (2023-2024)"
-    now: "Ph.D. student at Nanjing University"
-
-  - name: "Kangdao Liu"
-    background: "Research Intern (2024)"
-    now: "Ph.D. student at University of Macau"
-
-  - name: "Qiang Hu"
-    background: "Undergraduate student at SUSTech (2025)"
-    now: "Ph.D. student at SUNY Buffalo"
-
-  - name: "Xuanning Zhou"
-    background: "Research Intern (2024-2025)"
-    now: "Mphil at CUHK(SZ)"
-
-recruitment: >
-  I am always actively looking for Postdocs, PhDs, and RA/interns to join our research. 
-  If you are interested, please send an email to weihx@sustech.edu.cn with your CV and 
-  transcripts attached. For more details, please refer to [this page](https://zhuanlan.zhihu.com/p/665497780?).
-
+  - name: "Wenjun Ding"
+    role: "Research Intern, 2025"
+    now: "Ph.D. student, CUHK(SZ)"

@@ -1,7 +1,6 @@
 <section id="students" class="section">
   <div class="container">
     <h2 class="section-title">{{ .Site.Data.students.lab_name }}</h2>
-    <p style="color: black; margin-bottom: 2rem;">{{ .Site.Data.students.lab_description }}</p>
 
     <h3 class="student-category-title">Current members</h3>
     <div class="grid-students">
@@ -17,6 +16,7 @@
           </div>
           <div class="student-meta" style="color: #000; font-weight: 600;">Postdoc</div>
           <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}
@@ -34,6 +34,7 @@
           </div>
           <div class="student-meta" style="color: #000; font-weight: 600;">Ph.D. Student</div>
           <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}
@@ -51,6 +52,7 @@
           </div>
           <div class="student-meta" style="color: #000; font-weight: 600;">Master Student</div>
           <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}
@@ -68,6 +70,23 @@
           </div>
           <div class="student-meta" style="color: #000; font-weight: 600;">Research Assistant</div>
           <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
+        </div>
+      </div>
+      {{ end }}
+      {{ end }}
+
+      {{/* Undergraduates */}}
+      {{ with .Site.Data.students.undergraduate }}
+      {{ range . }}
+      <div class="student-card">
+        <div class="student-info">
+          <div class="student-name">
+            {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+          </div>
+          <div class="student-meta" style="color: #000; font-weight: 600;">Undergraduate Student</div>
+          <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}
@@ -85,6 +104,7 @@
           </div>
           <div class="student-meta" style="color: #000; font-weight: 600;">Research Intern</div>
           <div class="student-meta">{{ .background }}</div>
+          {{ with .start }}<div class="student-since">Joined {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}
@@ -98,12 +118,11 @@
       <div class="student-card">
         <div class="student-info">
           <div class="student-name">
-            {{ .name }}
+            {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
           </div>
-          <div class="student-meta" style="color: #000; font-weight: 600;">{{ .background }}</div>
-          <div class="student-meta">
-            {{ if .now }}{{ .now }}{{ end }}
-          </div>
+          {{ with .role }}<div class="student-meta" style="color: #000; font-weight: 600;">{{ . }}</div>{{ end }}
+          {{ with .now }}<div class="student-dest"><i class="fas fa-arrow-right-long"></i> {{ . }}</div>{{ end }}
+          {{ with .background }}<div class="student-bg"><i class="fas fa-graduation-cap"></i> {{ . }}</div>{{ end }}
         </div>
       </div>
       {{ end }}

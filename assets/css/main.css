@@ -235,15 +235,25 @@ li {
 
 /* === Hero === */
 .hero {
-  display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 3rem;
-  align-items: center;
   padding: 2rem 0;
+}
+
+/* Contain the floated photo */
+.hero::after {
+  content: '';
+  display: block;
+  clear: both;
 }
 
 .hero-photo {
   position: relative;
+  float: left;
+  width: 190px;
+  margin: 0 2rem 0.5rem 0;
+}
+
+.hero-photo .social-links {
+  margin-top: 1rem;
 }
 
 .hero-photo img {
@@ -267,6 +277,348 @@ li {
   color: var(--text-muted);
   margin-bottom: 1.5rem;
   font-weight: 400;
+}
+
+/* Only the intro paragraph wraps beside the photo; everything after it spans the full width */
+.bio-content> :nth-child(n+2) {
+  clear: both;
+}
+
+/* === Research framework (flow) === */
+.research-flow {
+  margin: 1.6rem 0 0.5rem;
+}
+
+.flow-caption {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.7rem;
+}
+
+.flow-track {
+  display: flex;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.flow-node {
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: center;
+  padding: 1rem 0.7rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: linear-gradient(160deg, #fff 0%, var(--bg-light) 100%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.flow-node:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.flow-arrow {
+  display: flex;
+  align-items: center;
+  color: var(--accent);
+  opacity: 0.45;
+  font-size: 0.8rem;
+}
+
+.research-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.flow-node .research-icon {
+  margin: 0 auto 0.6rem;
+}
+
+.research-stage {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.2rem;
+}
+
+.research-flow h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+/* Node titles are short enough to stay on one line */
+.flow-node h4 {
+  white-space: nowrap;
+}
+
+/* Each node poses the open question of its stage */
+.flow-node p {
+  font-style: italic;
+}
+
+.research-flow p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-bottom: 0;
+}
+
+/* Theory band: spans the whole pipeline instead of sitting in one stage */
+.flow-base {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  position: relative;
+  margin-top: 1.4rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px dashed var(--accent);
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--bg-light) 0%, #eef4fc 100%);
+}
+
+/* Connector from the pipeline down to the theory band */
+.flow-base::before {
+  content: '';
+  position: absolute;
+  top: -0.9rem;
+  left: 50%;
+  width: 1px;
+  height: 0.9rem;
+  background: var(--accent);
+  opacity: 0.45;
+}
+
+.flow-base-tag {
+  font-size: 0.7rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--text-muted);
+  letter-spacing: 0;
+}
+
+/* === Recruiting call-out === */
+.join-box {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  position: relative;
+  overflow: hidden;
+  margin-top: 1.6rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(120deg, var(--primary) 0%, var(--accent) 100%);
+  box-shadow: var(--shadow-md);
+  color: #fff;
+}
+
+/* Soft highlight in the top-right corner */
+.join-box::after {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -40px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.join-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 1.1rem;
+}
+
+.join-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  z-index: 1;
+}
+
+.join-box h4 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.2rem;
+}
+
+.join-box p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 0;
+}
+
+.join-cta {
+  flex: 0 0 auto;
+  z-index: 1;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.join-cta:hover {
+  color: var(--accent);
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.join-cta i {
+  font-size: 0.72rem;
+  margin-left: 0.3rem;
+}
+
+/* Narrow screens: the pipeline flows top-down instead of left-right */
+@media (max-width: 900px) {
+  .flow-track {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .flow-arrow {
+    justify-content: center;
+    transform: rotate(90deg);
+    padding: 0.15rem 0;
+  }
+
+  .flow-base::before {
+    display: none;
+  }
+
+  .join-box {
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .join-cta {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.social-links {
+  margin-top: 1rem;
+}
+
+.hero-photo img {
+  width: 100%;
+  border-radius: 12px;
+  /* Soft square */
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.3s ease;
+}
+
+.hero-photo img:hover {
+  transform: scale(1.02);
+}
+
+.hero-text h1 {
+  color: var(--primary);
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+/* Only the intro paragraph wraps beside the photo; everything after it spans the full width */
+.bio-content> :nth-child(n+2) {
+  clear: both;
+}
+
+/* Research directions */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.research-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fff 0%, var(--bg-light) 100%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.research-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.research-stage {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+}
+
+.research-card h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+}
+
+/* Theory underpins every stage rather than sitting in one */
+.research-card-theory {
+  background: linear-gradient(135deg, var(--bg-light) 0%, #eef4fc 100%);
+  border-style: dashed;
+}
+
+.research-card p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-bottom: 0;
 }
 
 .social-links {
@@ -868,14 +1220,13 @@ li {
 
   /* Hero adjustments */
   .hero {
-    grid-template-columns: 1fr;
     text-align: center;
-    gap: 2rem;
   }
 
   .hero-photo {
+    float: none;
     width: 200px;
-    margin: 0 auto;
+    margin: 0 auto 2rem;
   }
 
   .hero-photo img {
@@ -884,6 +1235,10 @@ li {
 
   .social-links {
     justify-content: center;
+  }
+
+  .flow-base {
+    text-align: left;
   }
 
   /* Tabs wrapping */

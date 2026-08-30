@@ -1,15 +1,15 @@
+{{ $page := . }}
 <nav class="top-nav" id="top-nav">
   <div class="container nav-inner">
-    <a href="#" class="nav-brand">Hongxin Wei</a>
+    <a href="{{ .Site.Home.RelPermalink }}" class="nav-brand">Hongxin Wei</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
       <i class="fas fa-bars"></i>
     </button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#service">Service</a></li>
-      <li><a href="#students">Students</a></li>
+      <li><a href="{{ .Site.Home.RelPermalink }}" {{ if $page.IsHome }}class="active"{{ end }}>Home</a></li>
+      {{ range .Site.RegularPages.ByWeight }}
+      <li><a href="{{ .RelPermalink }}" {{ if eq $page.RelPermalink .RelPermalink }}class="active"{{ end }}>{{ .Title }}</a></li>
+      {{ end }}
     </ul>
   </div>
 </nav>

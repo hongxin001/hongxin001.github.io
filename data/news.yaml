@@ -1,3 +1,11 @@
+- date: "2026-08"
+  text: >
+    We release [KloseMD](https://klosedoc.com/), an alternative platform  to Overleaf and HackMD, supporting collaborative writing and AI assistance in Markdown, Latex, and Typst.
+
+- date: "2026-08"
+  text: >
+    We release a new search agent framework ["SearchKit"](https://github.com/ml-stat-Sustech/SearcherKit) and a search agent benchmark ["BCP-Link"](https://ml-stat-sustech.github.io/bcp-link-leaderboard/).
+
 - date: "2026-05"
   text: >
     Four papers are accepted by ICML 2026. Congratulations to Zhenlong, Sai, and Junxian!
